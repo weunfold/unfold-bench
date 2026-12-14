@@ -2,7 +2,7 @@
 
 Open benchmarks for the parts of Unfold, the open personal agent from we unfold. Each part (deciding what to remember, choosing how to reply, talking) is measured on its own: real tasks, the exact settings used, and the evidence for every score. Local models that run for free on your own computer are listed first. Cloud models show what each run cost.
 
-The data in `data/` is what the bench page on [weunfold.github.io](https://weunfold.github.io/) renders.
+The data in `data/` is what the bench page on [Unfold Bench](https://weunfold.ai/bench/) renders.
 
 ## What is here
 
@@ -85,5 +85,7 @@ python3 runners/checkpoints.py
 Their data stays in their own repositories under their own licences.
 
 ## Licence
+
+See [NOTICE.md](NOTICE.md) for the scope of the root licence and third-party notices.
 
 MIT for the code and the data in this repository. See `LICENSE`.
